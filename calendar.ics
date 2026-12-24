@@ -4,6 +4,26 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:글쟁이들
 BEGIN:VEVENT
+UID:ongi-letter-close-20270104@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:접수 마감: 랜선 온기우체부
+DESCRIPTION:https://ongibox.co.kr/ongivolunteerl\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dongyang-close-20270131@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: 대한민국 동양서예대전
+DESCRIPTION:https://orientalcalligraphy.org/contests\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:misul-muninhwa-open-20270308@copying.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270308
