@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:초등학교 첫걸음 수기 공모전
+BEGIN:VEVENT
+UID:first-school-close-20270113@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:접수 마감: 초등학교 첫걸음 수기 공모전
+DESCRIPTION:https://i-nuri.go.kr/parents/board/view.do?menu_idx=12&manage
+ _idx=35&board_idx=6884\n날짜는 바뀔 수 있어요. 공식 안내를
+  확인하세요.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 초등학교 첫걸음 수기 공모전
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
