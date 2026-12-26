@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:마로니에여성백일장
+BEGIN:VEVENT
+UID:marronnier-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:마로니에여성백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.10에 신청을 시작했어요.\nhttp
+ s://munjang.or.kr/board.es?mid=a12900000000&bid=0023&act=view&ord=B&list
+ _no=112703&nPage=1&c_page=\n정리한 쪽: https://geuljaengi.com/c/marr
+ onnier/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:마로니에여성백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:고산황기로 전국학생서예대전
+BEGIN:VEVENT
+UID:gosan-student-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:고산황기로 학생 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.28에 접수를 시작했어요.\nhttp
+ ://www.gumi.go.kr/museum/page.do?mid=48\n정리한 쪽: https://geuljaen
+ gi.com/c/gosan-student/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고산황기로 학생 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

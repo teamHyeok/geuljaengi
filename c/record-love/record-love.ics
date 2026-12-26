@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:기록사랑 공모전
+BEGIN:VEVENT
+UID:record-love-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:기록사랑 공모전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.16에 접수를 시작했어요.\nhttp
+ s://www.archives.go.kr/next/newnews/contestInfo.do\n정리한 쪽: https
+ ://geuljaengi.com/c/record-love/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:기록사랑 공모전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:사랑의 편지쓰기
+BEGIN:VEVENT
+UID:love-letter-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:사랑의 편지쓰기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.1에 접수를 시작했어요.\nhttp
+ s://www.sejong.go.kr/bbs/R0071/list.do\n정리한 쪽: https://geuljaeng
+ i.com/c/love-letter/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:사랑의 편지쓰기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

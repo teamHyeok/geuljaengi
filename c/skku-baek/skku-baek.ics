@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:성균관대 전국고교백일장
+BEGIN:VEVENT
+UID:skku-baek-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:성균관대 전국고교백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.28에 신청을 시작했어요.\nhttp
+ s://contest.skku.edu/compose/notice.do?mode=view&articleNo=66788\n정리
+ 한 쪽: https://geuljaengi.com/c/skku-baek/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:성균관대 전국고교백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

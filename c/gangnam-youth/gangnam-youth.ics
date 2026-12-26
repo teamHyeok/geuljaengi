@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:강남구 세계청소년백일장
+BEGIN:VEVENT
+UID:gangnam-youth-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:강남구 세계청소년백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.1에 신청을 시작했어요.\nhttp
+ s://www.gangnam.go.kr/office/iwyouth/board/IWYOUTH00002/1620/view.do?mid
+ =IWYOUTH030102\n정리한 쪽: https://geuljaengi.com/c/gangnam-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:강남구 세계청소년백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

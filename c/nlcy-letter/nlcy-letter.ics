@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:책 속 인물에게 보내는 한글 손 편지
+BEGIN:VEVENT
+UID:nlcy-letter-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:책 속 인물 손 편지 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.1에 접수를 시작했어요.\nhttps
+ ://www.nlcy.go.kr/NLCY/contents/C30103010000.do\n정리한 쪽: https://
+ geuljaengi.com/c/nlcy-letter/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:책 속 인물 손 편지 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

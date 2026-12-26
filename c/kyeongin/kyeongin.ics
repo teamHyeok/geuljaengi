@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:가정의 달 손편지 공모전
+BEGIN:VEVENT
+UID:kyeongin-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:가정의 달 손편지 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.3.27에 접수를 시작했어요.\nhttp
+ ://www.kyeongin.com/article/1733260\n정리한 쪽: https://geuljaengi.c
+ om/c/kyeongin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:가정의 달 손편지 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

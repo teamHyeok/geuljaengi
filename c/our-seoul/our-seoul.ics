@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:우리 서울 이야기 공모
+BEGIN:VEVENT
+UID:our-seoul-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:우리 서울 이야기 공모 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.11.10에 접수를 시작했어요.\nhtt
+ p://www.imhs.co.kr/customer/notice_read.html?seq=465&page=1\n정리한 
+ 쪽: https://geuljaengi.com/c/our-seoul/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:우리 서울 이야기 공모 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

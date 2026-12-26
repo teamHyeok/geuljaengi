@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:우체국 문화전 글짓기
+BEGIN:VEVENT
+UID:post-culture-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:우체국 문화전 글짓기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.1에 접수를 시작했어요.\nhttps
+ ://www.xn--3e0bp5xv1i6jbm2lq6p.com/summary/summary.php\n정리한 쪽: h
+ ttps://geuljaengi.com/c/post-culture/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:우체국 문화전 글짓기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

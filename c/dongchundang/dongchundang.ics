@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:동춘당 · 김호연재 전국휘호대회
+BEGIN:VEVENT
+UID:dongchundang-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:동춘당 휘호대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.1에 접수를 시작했어요.\nhttps
+ ://ddcc.or.kr/%ec%b0%b8%ec%97%ac-%eb%b0%8f-%ec%8b%a0%ec%b2%ad/%eb%8f%99%
+ ec%b6%98%eb%8b%b9%ec%a0%84%ea%b5%ad%ed%9c%98%ed%98%b8%eb%8c%80%ed%9a%8c/
+ %ea%b0%9c%ec%b5%9c%ec%9a%94%ea%b0%95/\n정리한 쪽: https://geuljaengi
+ .com/c/dongchundang/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:동춘당 휘호대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

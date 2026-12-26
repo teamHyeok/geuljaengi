@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:세종대왕께 손편지 쓰기
+BEGIN:VEVENT
+UID:king-sejong-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:세종대왕께 손편지 쓰기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.9.1에 접수를 시작했어요.\nhttps
+ ://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_n
+ o=202509020033\n정리한 쪽: https://geuljaengi.com/c/king-sejong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세종대왕께 손편지 쓰기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

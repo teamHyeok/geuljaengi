@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:관동별곡 송강 전국 고교생 백일장
+BEGIN:VEVENT
+UID:songgang-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:관동별곡 백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.19에 신청을 시작했어요.\nhttp
+ s://www.kado.net/news/articleView.html?idxno=2078615\n정리한 쪽: htt
+ ps://geuljaengi.com/c/songgang/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:관동별곡 백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

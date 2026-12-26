@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:신석초 캘리그라피대회
+BEGIN:VEVENT
+UID:sinseokcho-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:신석초 캘리 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.1에 접수를 시작했어요.\nhttps
+ ://www.cnkccf.or.kr/seocheon.do\n정리한 쪽: https://geuljaengi.com/c
+ /sinseokcho/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신석초 캘리 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

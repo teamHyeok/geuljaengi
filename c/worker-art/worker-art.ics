@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:노동자 문화예술제 문학제
+BEGIN:VEVENT
+UID:worker-art-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:노동자 문화예술제 문학제 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.1에 접수를 시작했어요.\nhttps
+ ://welfare.comwel.or.kr/default/page.do?mCode=K011020040\n정리한 쪽:
+  https://geuljaengi.com/c/worker-art/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:노동자 문화예술제 문학제 접수 열렸는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

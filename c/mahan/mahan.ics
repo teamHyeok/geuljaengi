@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:마한서예문인화대전
+BEGIN:VEVENT
+UID:mahan-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:마한서예문인화대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.19에 접수를 마감했어요.\nhttp
+ s://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_
+ no=202607210015\n정리한 쪽: https://geuljaengi.com/c/mahan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:마한서예문인화대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

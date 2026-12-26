@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:무릉서예대전
+BEGIN:VEVENT
+UID:mureung-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:무릉서예대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.6에 접수를 시작했어요.\nhttps
+ ://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_n
+ o=202605290024\n정리한 쪽: https://geuljaengi.com/c/mureung/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:무릉서예대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울과학기술대 고교생 문예백일장
+BEGIN:VEVENT
+UID:seoultech-baek-look-2027@copying.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:서울과기대 백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.16에 신청을 시작했어요.\nhttp
+ s://writing-creative.seoultech.ac.kr/\n정리한 쪽: https://geuljaengi
+ .com/c/seoultech-baek/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울과기대 백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

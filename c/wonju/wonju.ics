@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전국 서예 · 문인화대전
+BEGIN:VEVENT
+UID:wonju-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:원주 서예대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.8에 접수를 시작했어요.\nhttp:
+ //wjmunwha.or.kr/bbs/board.php?bo_table=sub04_01\n정리한 쪽: https:/
+ /geuljaengi.com/c/wonju/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:원주 서예대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

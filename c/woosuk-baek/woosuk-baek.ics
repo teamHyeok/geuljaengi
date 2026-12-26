@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:우석대 전국 고교생 문예 백일장
+BEGIN:VEVENT
+UID:woosuk-baek-look-2027@copying.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:우석대 고교백일장 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.31에 접수를 마감했어요.\nhttp
+ s://munchang.woosuk.ac.kr/2015/inner.php?sMenu=main\n정리한 쪽: http
+ s://geuljaengi.com/c/woosuk-baek/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:우석대 고교백일장 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

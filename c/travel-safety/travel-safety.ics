@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:해외에서 겪은 사건사고 경험담
+BEGIN:VEVENT
+UID:travel-safety-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:해외 사건사고 수기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.16에 접수를 시작했어요.\nhttp
+ s://www.mofa.go.kr/www/brd/m_4076/view.do?seq=372343\n정리한 쪽: htt
+ ps://geuljaengi.com/c/travel-safety/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:해외 사건사고 수기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

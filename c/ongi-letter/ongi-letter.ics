@@ -5,13 +5,19 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:랜선 온기우체부
 BEGIN:VEVENT
 UID:ongi-letter-close-20270104@copying.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:접수 마감: 랜선 온기우체부
 DESCRIPTION:https://ongibox.co.kr/ongivolunteerl\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://geu
+ ljaengi.com/c/ongi-letter/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 랜선 온기우체부
+TRIGGER:-P13DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 랜선 온기우체부

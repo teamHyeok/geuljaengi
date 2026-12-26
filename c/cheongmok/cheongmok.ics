@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청목캘리그라피 공모전
+BEGIN:VEVENT
+UID:cheongmok-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:청목캘리그라피 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.10.1에 접수를 시작했어요.\nhttp
+ s://www.kcca-society.kr/contest-register\n정리한 쪽: https://geuljae
+ ngi.com/c/cheongmok/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청목캘리그라피 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

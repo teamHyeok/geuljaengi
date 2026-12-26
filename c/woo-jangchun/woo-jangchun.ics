@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:우장춘 박사를 아세요? 어린이 글짓기
+BEGIN:VEVENT
+UID:woo-jangchun-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:우장춘 글짓기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.20에 접수를 시작했어요.\nhttp
+ s://www.nihhs.go.kr/usr/nihhs/news_Notice_view.do?mc=MN0000000135&idx=38
+ 127\n정리한 쪽: https://geuljaengi.com/c/woo-jangchun/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:우장춘 글짓기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:연세대 외국인 한글백일장
+BEGIN:VEVENT
+UID:yonsei-hangeul-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:연세대 외국인 한글백일장 새 날짜 나왔는지 보
+ 기
+DESCRIPTION:지난번에는 2025.10.1에 열렸어요.\nhttps://www.yskli
+ .com/life.php?mid=K03_04\n정리한 쪽: https://geuljaengi.com/c/yonsei
+ -hangeul/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:연세대 외국인 한글백일장 새 날짜 나왔는지 
+ 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

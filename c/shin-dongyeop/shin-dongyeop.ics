@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:신동엽 시인 전국 고교 백일장
+BEGIN:VEVENT
+UID:shin-dongyeop-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:신동엽 백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.10에 신청을 마감했어요.\nhttp
+ ://shindongyeop.com/sdy/bbs/board.php?bo_table=notice\n정리한 쪽: ht
+ tps://geuljaengi.com/c/shin-dongyeop/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신동엽 백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

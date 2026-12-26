@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:장애인가족행복페스티벌 수기 공모
+BEGIN:VEVENT
+UID:disabled-family-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:장애인가족 수기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.9에 접수를 시작했어요.\nhttp:
+ //www.kappd.or.kr/kappd/bbs/board.php?bo_table=bo_01&wr_id=1520\n정리
+ 한 쪽: https://geuljaengi.com/c/disabled-family/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:장애인가족 수기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

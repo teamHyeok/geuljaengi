@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전국 청소년 숲사랑 작품공모전
+BEGIN:VEVENT
+UID:forest-love-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:숲사랑 공모전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.17에 접수를 시작했어요.\nhttp
+ s://www.greenranger.or.kr/main/award_guide.php\n정리한 쪽: https://g
+ euljaengi.com/c/forest-love/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:숲사랑 공모전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

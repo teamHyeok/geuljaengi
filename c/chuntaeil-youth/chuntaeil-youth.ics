@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전태일청소년문학상
+BEGIN:VEVENT
+UID:chuntaeil-youth-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:전태일청소년문학상 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.12에 접수를 마감했어요.\nhttp
+ s://chuntaeil.org/founot_03/97\n정리한 쪽: https://geuljaengi.com/c/
+ chuntaeil-youth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전태일청소년문학상 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

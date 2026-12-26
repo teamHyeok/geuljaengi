@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:스승의 날 손편지 공모전
+BEGIN:VEVENT
+UID:teacher-letter-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:스승의 날 손편지 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.4.1에 접수를 시작했어요.\nhttp:
+ //www.jje.go.kr/index.jje?menuCd=DOM_000000108006006003\n정리한 쪽: 
+ https://geuljaengi.com/c/teacher-letter/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:스승의 날 손편지 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

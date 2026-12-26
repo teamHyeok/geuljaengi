@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:책갈피 독서편지 공모전
+BEGIN:VEVENT
+UID:bookmark-letter-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+SUMMARY:책갈피 독서편지 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.3에 접수를 시작했어요.\nhttps
+ ://chamsaram.org/sub365.html?html=cham_book_2026.html&sc=sc4\n정리한 
+ 쪽: https://geuljaengi.com/c/bookmark-letter/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:책갈피 독서편지 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

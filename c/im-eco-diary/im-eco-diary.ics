@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:iM환경일기 대회
+BEGIN:VEVENT
+UID:im-eco-diary-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:iM환경일기 대회 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.13에 접수를 시작했어요.\nhttp
+ s://www.xn--im-q81i11ce38dcws.com/summary/summary.php\n정리한 쪽: ht
+ tps://geuljaengi.com/c/im-eco-diary/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:iM환경일기 대회 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

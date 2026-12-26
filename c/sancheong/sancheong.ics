@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전국학생한글백일장
+BEGIN:VEVENT
+UID:sancheong-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+SUMMARY:전국학생한글백일장 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.1에 접수를 시작했어요.\nhttp:
+ //sancheong.or.kr/?page_id=778\n정리한 쪽: https://geuljaengi.com/c/
+ sancheong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전국학생한글백일장 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

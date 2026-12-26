@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:진해 군항제 전국 한글 백일장
+BEGIN:VEVENT
+UID:jinhae-baek-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:군항제 백일장 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.4.4에 열렸어요.\nhttps://cafe.daum.
+ net/jhmunin\n정리한 쪽: https://geuljaengi.com/c/jinhae-baek/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:군항제 백일장 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

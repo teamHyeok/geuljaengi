@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:김유정백일장
+BEGIN:VEVENT
+UID:kimyujeong-look-2027@copying.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:김유정백일장 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.1에 신청을 시작했어요.\nhttps
+ ://www.kimyoujeong.org/bbs/board.php?bo_table=notice&wr_id=397\n정리
+ 한 쪽: https://geuljaengi.com/c/kimyujeong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:김유정백일장 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

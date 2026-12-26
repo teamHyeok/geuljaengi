@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:세종특별자치시서예대전
+BEGIN:VEVENT
+UID:sejong-seoye-look-2027@copying.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:세종시서예대전 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.22에 접수를 시작했어요.\nhttp
+ ://www.seohyeob.or.kr/web/bbs/board.php?bo_table=sj_notice\n정리한 
+ 쪽: https://geuljaengi.com/c/sejong-seoye/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:세종시서예대전 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
