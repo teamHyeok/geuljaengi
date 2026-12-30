@@ -435,9 +435,17 @@ td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}td:f
 #changes li>a:not(:first-child),#changes .lk{display:inline-flex;align-items:center;min-height:44px;margin-right:14px}
 #changes del{color:var(--ink2)}#changes strong{color:var(--brand)}
 
+#my .gi[data-sif-options]:not([hidden]){display:block;color:var(--ink);font-weight:600}
+#my .sif-line{display:block}
+
 /* this site only */
 #poem-week{margin:24px 0}#poem-week ol{list-style:none;padding:0;margin:8px 0}
 #poem-week li{display:flex;align-items:center;gap:6px;justify-content:space-between;border-top:1px solid var(--line2)}
 #poem-week li a{display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none}
-#poem-week small,#poem-week [role=status]{font-size:14px;color:var(--ink2)}
-#poem-week li a:last-child{flex:none;font-size:14px}#poem-week li.wrote a:last-child,#poem-week [aria-current]{color:var(--brand);font-weight:700}
+#poem-week small{font-size:14px;color:var(--ink2)}
+#poem-week li a:last-child{flex:none;font-size:14px}#poem-week [aria-current]{color:var(--brand);font-weight:700}
+#line-start{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin:12px 0;color:var(--ink2);font-size:15px}
+#line-start a{color:var(--brand);font-weight:700;padding:8px 0}
+.vs.big li p .poem-line{color:inherit;font:inherit;padding:0;text-decoration-style:dotted}
+.vs.big li p .poem-line:is(:hover,:focus-visible){color:var(--brand);text-decoration-color:currentColor;text-decoration-style:solid}
+@media print{.vs.big li p .poem-line{display:inline!important;text-decoration:none!important;color:inherit!important}}
